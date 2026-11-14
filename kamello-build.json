@@ -1,0 +1,8 @@
+{
+  "edition": "github",
+  "target": "pages",
+  "exercises": [
+    "stationary-march",
+    "heel-raise"
+  ]
+}
