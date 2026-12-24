@@ -1,11 +1,8 @@
-Kamello GitHub — revisão de 14/11/2026
+Kamello® 1.5.0 • GitHub Pages
 
-Extraia o ZIP e envie o CONTEÚDO da pasta Kamello GitHub à raiz do repositório de apresentação. Inclua index.html, assets, tour, .github e .nojekyll. O workflow publica os arquivos já compilados: em Settings > Pages, selecione GitHub Actions. Substitua a publicação anterior pelo conjunto atual, mantendo os avisos de terceiros. Se preferir publicar por branch, selecione a raiz dessa branch e preserve .nojekyll.
+1. Extraia o ZIP e abra a pasta Kamello GitHub.
+2. No repositório kauaevertondelira/kamellosaude, use Add file > Upload files. Selecione o conteúdo da pasta para que index.html fique na raiz. Mantenha a pasta .github e o arquivo .nojekyll existentes. O envio de um ZIP fechado não atualiza o site.
+3. Confirme o commit na branch main. O fluxo de publicação já existe em .github/workflows/deploy-pages.yml. Confira em Actions se a publicação terminou e em Settings > Pages se a origem é GitHub Actions.
+4. Abra o endereço de Pages em uma janela privada e confirme se a página mostra a Professora Karla. Teste Entrar, Iniciar pausa e Escolher atividade.
 
-Acesse #/acesso e use os atalhos Usuário, Kamello e Empresas. Senha dos atalhos: KamelloDemo!2026. Cadastros locais usam e-mails terminados em .demo. A conta Kamello permite revisar catálogo, documentos, empresas, planos e indicadores, além das ferramentas locais.
-
-Este pacote replica a interface da versão integrada. Os dados são locais ao navegador: não conecta Firebase, API Kamello ou Asaas, não envia e-mails e não realiza cobranças. Não usar dados reais de funcionários. A aparência da interface não muda essa separação técnica.
-
-Marcha Estacionária e Elevação de Calcanhares estão na biblioteca, com animação própria, etapas e tempos de 5 e 3 minutos, incluindo descanso. Os novos IDs são adicionados ao armazenamento antigo sem substituir os conteúdos editados; se o catálogo já tem 40 itens, os IDs ausentes não são inseridos automaticamente.
-
-Até 7 empresas, 200 contas por empresa e 1.400 no total. Os 200 simultâneos são meta da versão integrada a testar na hospedagem. Licenças reunidas em AVISOS-TERCEIROS.txt e LICENCAS-TERCEIROS.json. O servidor, os documentos privados e chaves de assinatura não pertencem ao repositório público.
+O conteúdo deste pacote é público e usa apenas dados de demonstração. Preserve os avisos e as licenças. Mantenha o código da Full Edition e as credenciais fora do repositório público.
